@@ -1,5 +1,7 @@
 # AGENTS.md
 
+**每次任务必读 [项目宪法](CONSTITUTION.md)、[接口约定](docs/fork/interfaces.md)、[移动兼容清单](docs/fork-mobile-compatibility.md) 和对应指南（[Android](docs/fork/android.md)、[PC](docs/fork/pc.md)、[Linux 服务端](docs/fork/server.md)）。** 先核对分支和职责。先写需求与设计，接口以 release 已接纳的文档为准。遇到冲突、缺文档或官方 iOS 兼容风险，先停下受影响的实现并报告。以下上游约定在不冲突时适用。
+
 Rules a check cannot hold. `pnpm checks`, `pnpm lint`, typecheck and the PR metadata job enforce the rest, and each failure names its fix: run them before pushing and follow what they say.
 
 ## Product
